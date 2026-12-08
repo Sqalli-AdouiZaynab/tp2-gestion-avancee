@@ -1,3 +1,5 @@
+// Fonctionnalité de recherche en cours de développement
+// Recherche d'un apprenant par son nom
 function ajouterapprenant() {
     const champ = document.getElementById("nom");
     const nom = champ.value.trim();
