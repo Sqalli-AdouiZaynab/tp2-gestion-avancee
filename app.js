@@ -1,5 +1,6 @@
 // Fonctionnalité de recherche en cours de développement
 // Recherche d'un apprenant par son nom
+// Commentaire inutile pour tester git revert
 function ajouterapprenant() {
     const champ = document.getElementById("nom");
     const nom = champ.value.trim();
